@@ -70,6 +70,67 @@ section h3 {
   color: #0066cc;
 }
 
+.participants-section {
+  margin-top: 15px;
+  padding: 14px 15px 10px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #fafafa;
+  border-radius: 0 0 5px 5px;
+}
+
+.participants-count {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.participants-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #444;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.participant-item:last-child {
+  border-bottom: none;
+}
+
+.participant-delete-button {
+  border: none;
+  background: #ffebee;
+  color: #c62828;
+  font-size: 1.2rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.participant-delete-button:hover {
+  background-color: #ffcdd2;
+  color: #b71c1c;
+}
+
+.no-participants {
+  margin: 10px 0 0;
+  color: #666;
+  font-style: italic;
+}
+
 .activity-card p {
   margin-bottom: 8px;
 }
